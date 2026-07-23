@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadows – Theme</title>
+  <script>
+    (function () {
+      try {
+        document.documentElement.classList.add(
+          localStorage.getItem("theme") || "dark"
+        );
+      } catch (e) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://rsms.me/" />
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="figma_styles.css" />
+  <link rel="stylesheet" href="colors.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="styles">
+  <div class="page">
+    <aside class="sidebar">
+      <nav class="sidebar-nav" aria-label="Primary">
+        <div class="nav-group">
+          <h2 class="nav-group-title">Theme</h2>
+          <ul>
+            <li><a href="typography.html">Typography</a></li>
+            <li>
+              <a href="index.html" class="active" aria-current="page">Shadows</a>
+            </li>
+            <li><a href="radius.html">Radius</a></li>
+            <li><a href="space.html">Space</a></li>
+            <li><a href="colors.html">Colors</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" data-theme-set="light" aria-pressed="false">
+            Light
+          </button>
+          <button type="button" data-theme-set="dark" aria-pressed="true">
+            Dark
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content content-wide">
+      <header class="content-header">
+        <h1>Shadows</h1>
+      </header>
+
+      <section id="elevation" class="content-section">
+        <h2 class="section-title">Elevation</h2>
+        <div class="elevation-gallery">
+          <div class="elevation-gallery-track">
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-1"></div>
+              <span class="elevation-label">1</span>
+            </div>
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-2"></div>
+              <span class="elevation-label">2</span>
+            </div>
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-3"></div>
+              <span class="elevation-label">3</span>
+            </div>
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-4"></div>
+              <span class="elevation-label">4</span>
+            </div>
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-5"></div>
+              <span class="elevation-label">5</span>
+            </div>
+            <div class="elevation-item">
+              <div class="elevation-swatch elevation-6"></div>
+              <span class="elevation-label">6</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="toc">
+      <nav aria-label="On this page">
+        <h2 class="toc-title">Quick nav</h2>
+        <ul>
+          <li><a href="#elevation">Elevation</a></li>
+          <li><a href="#tokens">Shadow tokens</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+  <script src="toc.js"></script>
+  <script src="theme.js"></script>
+</body>
+
+</html>

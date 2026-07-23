@@ -1,0 +1,102 @@
+.styles {
+  --typography-display-display-1: 192px;
+  --typography-display-display-2: 160px;
+  --typography-display-display-3: 128px;
+  --typography-display-display-4: 96px;
+  --typography-display-display-5: 60px;
+  --typography-heading-heading-1: 48px;
+  --typography-heading-heading-2: 36px;
+  --typography-heading-heading-3: 30px;
+  --typography-heading-heading-4: 24px;
+  --typography-label-large: 20px;
+  --typography-label-medium: 16px;
+  --typography-label-small: 14px;
+  --typography-label-xs: 12px;
+  --typography-label-interactive-large: 20px;
+  --typography-label-interactive-medium: 16px;
+  --typography-label-interactive-small: 14px;
+  --typography-label-interactive-xs: 12px;
+  --typography-body-large: 20px;
+  --typography-body-medium: 16px;
+  --typography-body-small: 14px;
+  --typography-body-xs: 12px;
+  --typography-mono-label-large: 20px;
+  --typography-mono-label-medium: 16px;
+  --typography-mono-label-small: 14px;
+  --typography-mono-label-xs: 12px;
+  --typography-mono-body-large: 20px;
+  --typography-mono-body-medium: 16px;
+  --typography-mono-body-small: 14px;
+  --typography-mono-body-xs: 12px;
+  --typography-numeric-large: 20px;
+  --typography-numeric-medium: 16px;
+  --typography-numeric-small: 14px;
+  --typography-numeric-xs: 12px;
+}
+.elevation-1 { box-shadow: var(--elevation-1); }
+.elevation-2 { box-shadow: var(--elevation-2); }
+.elevation-3 { box-shadow: var(--elevation-3); }
+.elevation-4 { box-shadow: var(--elevation-4); }
+.elevation-5 { box-shadow: var(--elevation-5); }
+.elevation-6 { box-shadow: var(--elevation-6); }
+.typography-display-display-1 { font-size: var(--typography-display-display-1); line-height: 1.083333; font-weight: 400; }
+.typography-display-display-2 { font-size: var(--typography-display-display-2); line-height: 1.1; font-weight: 400; }
+.typography-display-display-3 { font-size: var(--typography-display-display-3); line-height: 1.125; font-weight: 400; }
+.typography-display-display-4 { font-size: var(--typography-display-display-4); line-height: 1.166667; font-weight: 400; }
+.typography-display-display-5 { font-size: var(--typography-display-display-5); line-height: 1.066667; font-weight: 400; }
+.typography-heading-heading-1 { font-size: var(--typography-heading-heading-1); line-height: 1.166667; font-weight: 600; }
+.typography-heading-heading-2 { font-size: var(--typography-heading-heading-2); line-height: 1.222222; font-weight: 600; }
+.typography-heading-heading-3 { font-size: var(--typography-heading-heading-3); line-height: 1.2; font-weight: 600; }
+.typography-heading-heading-4 { font-size: var(--typography-heading-heading-4); line-height: 1.333333; font-weight: 600; }
+.typography-label-large { font-size: var(--typography-label-large); line-height: 1.4; font-weight: 600; }
+.typography-label-medium { font-size: var(--typography-label-medium); line-height: 1.5; font-weight: 600; }
+.typography-label-small { font-size: var(--typography-label-small); line-height: 1.428571; font-weight: 600; }
+.typography-label-xs { font-size: var(--typography-label-xs); line-height: 1.333333; font-weight: 600; }
+.typography-label-interactive-large { font-size: var(--typography-label-interactive-large); line-height: 1.4; font-weight: 600; }
+.typography-label-interactive-medium { font-size: var(--typography-label-interactive-medium); line-height: 1.5; font-weight: 600; }
+.typography-label-interactive-small { font-size: var(--typography-label-interactive-small); line-height: 1.428571; font-weight: 600; }
+.typography-label-interactive-xs { font-size: var(--typography-label-interactive-xs); line-height: 1.333333; font-weight: 600; }
+.typography-body-large { font-size: var(--typography-body-large); line-height: 1.4; font-weight: 400; }
+.typography-body-medium { font-size: var(--typography-body-medium); line-height: 1.5; font-weight: 400; }
+.typography-body-small { font-size: var(--typography-body-small); line-height: 1.428571; font-weight: 400; }
+.typography-body-xs { font-size: var(--typography-body-xs); line-height: 1.333333; font-weight: 400; }
+.typography-mono-label-large { font-size: var(--typography-mono-label-large); line-height: 1.4; font-weight: 500; }
+.typography-mono-label-medium { font-size: var(--typography-mono-label-medium); line-height: 1.5; font-weight: 500; }
+.typography-mono-label-small { font-size: var(--typography-mono-label-small); line-height: 1.428571; font-weight: 500; }
+.typography-mono-label-xs { font-size: var(--typography-mono-label-xs); line-height: 1.333333; font-weight: 500; }
+.typography-mono-body-large { font-size: var(--typography-mono-body-large); line-height: 1.4; font-weight: 400; }
+.typography-mono-body-medium { font-size: var(--typography-mono-body-medium); line-height: 1.5; font-weight: 400; }
+.typography-mono-body-small { font-size: var(--typography-mono-body-small); line-height: 1.428571; font-weight: 400; }
+.typography-mono-body-xs { font-size: var(--typography-mono-body-xs); line-height: 1.333333; font-weight: 400; }
+.typography-numeric-large {
+  font-size: var(--typography-numeric-large);
+  line-height: 1.4;
+  font-weight: 400;
+  font-family: InterVariable, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+.typography-numeric-medium {
+  font-size: var(--typography-numeric-medium);
+  line-height: 1.5;
+  font-weight: 400;
+  font-family: InterVariable, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+.typography-numeric-small {
+  font-size: var(--typography-numeric-small);
+  line-height: 1.428571;
+  font-weight: 400;
+  font-family: InterVariable, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+.typography-numeric-xs {
+  font-size: var(--typography-numeric-xs);
+  line-height: 1.333333;
+  font-weight: 400;
+  font-family: InterVariable, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
